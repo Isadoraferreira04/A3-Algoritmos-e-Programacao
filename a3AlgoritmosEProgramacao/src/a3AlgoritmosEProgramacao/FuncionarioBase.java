@@ -11,7 +11,7 @@ public class FuncionarioBase extends Funcionario {
 		this.salarioFinal = salarioBase + extra;
 		
 	}
-	
+	 
 	@Override
 	public String toString() {
 		return "-------------------------\n" + 

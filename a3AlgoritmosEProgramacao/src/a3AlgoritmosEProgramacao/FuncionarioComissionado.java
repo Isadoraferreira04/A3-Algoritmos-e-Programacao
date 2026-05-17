@@ -14,7 +14,7 @@ public class FuncionarioComissionado extends Funcionario {
 		this.vendas = vendas;
 		
 		salarioFinal = salarioBase + (vendas * 0.10);
-	}
+	} 
 
 	@Override
 	public String toString() {

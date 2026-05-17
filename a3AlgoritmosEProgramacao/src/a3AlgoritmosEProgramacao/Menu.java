@@ -157,7 +157,7 @@ public class Menu {
 	        System.out.print(mensagem);
 
 	        nome = sc.nextLine();
-
+ 
 	        if (nome.matches(".*[a-zA-ZÀ-ÿ].*")) {
 	            return nome;
 	        } else {

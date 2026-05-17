@@ -12,7 +12,7 @@ public class FuncionarioProducao extends Funcionario {
 		this.valorPeca = valorPeca;
 		
 		
-	}
+	} 
 	
 	public void calcularSalarioP(int pecas, double valorPeca) {
 		this.pecas = pecas;
